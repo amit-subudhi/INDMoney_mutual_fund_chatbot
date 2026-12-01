@@ -301,7 +301,7 @@
     "sip_xirr_10y": null,
     "rolling_returns": null,
     "standard_deviation": null,
-    "nav_52w_high": "₹10.80",
+    "nav_52w_high": "₹10.83",
     "nav_52w_low": "₹9.12",
     "portfolio_overlap_pct": null,
     "expense_ratio_regular": null,
@@ -318,6 +318,10 @@
     "number_of_folios": null,
     "country_allocation": null,
     "historical_nav": [
+        {
+            "date": "30-11-2026",
+            "nav": "10.83000"
+        },
         {
             "date": "27-11-2026",
             "nav": "10.62000"
@@ -1293,19 +1297,15 @@
         {
             "date": "02-12-2025",
             "nav": "10.18000"
-        },
-        {
-            "date": "01-12-2025",
-            "nav": "10.21000"
         }
     ],
     "mfapi_fund_house": "Aditya Birla Sun Life Mutual Fund",
     "mfapi_scheme_type": "Open Ended Schemes",
     "mfapi_scheme_category": "Equity Scheme - Sectoral/ Thematic",
     "mfapi_scheme_name": "Aditya Birla Sun Life Quant Fund - Direct Plan - GROWTH",
-    "previous_day_nav": "10.65000",
-    "nav_change_absolute": "₹-0.03",
-    "nav_change_pct": "-0.28%",
+    "previous_day_nav": "10.62000",
+    "nav_change_absolute": "₹0.21",
+    "nav_change_pct": "1.98%",
     "taxation": {
         "fund_tax_category": "Equity",
         "stcg_tax_rate": "20%",
