@@ -321,6 +321,10 @@
     "country_allocation": null,
     "historical_nav": [
         {
+            "date": "01-12-2026",
+            "nav": "72.75000"
+        },
+        {
             "date": "30-11-2026",
             "nav": "73.31000"
         },
@@ -1295,19 +1299,15 @@
         {
             "date": "03-12-2025",
             "nav": "69.87000"
-        },
-        {
-            "date": "02-12-2025",
-            "nav": "70.08000"
         }
     ],
     "mfapi_fund_house": "Aditya Birla Sun Life Mutual Fund",
     "mfapi_scheme_type": "Open Ended Schemes",
     "mfapi_scheme_category": "Equity Scheme - ELSS",
     "mfapi_scheme_name": "Aditya Birla Sun Life ELSS Tax Saver Fund - Direct Plan - GROWTH",
-    "previous_day_nav": "71.88000",
-    "nav_change_absolute": "₹1.43",
-    "nav_change_pct": "1.99%",
+    "previous_day_nav": "73.31000",
+    "nav_change_absolute": "₹-0.56",
+    "nav_change_pct": "-0.76%",
     "taxation": {
         "fund_tax_category": "Equity",
         "stcg_tax_rate": "20%",
