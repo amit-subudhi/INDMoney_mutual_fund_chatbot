@@ -1,11 +1,11 @@
 {
     "fund_name": "HDFC Mid Cap Fund -Direct Plan - Growth Option",
-    "nav": "₹232.01",
-    "nav_date": "27 Nov 2026",
-    "nav_text": "Latest NAV for HDFC Mid Cap Fund Direct as of 27 Nov 2026 is ₹232.01",
+    "nav": "₹234.93",
+    "nav_date": "09 Dec 2026",
+    "nav_text": "Latest NAV for HDFC Mid Cap Fund Direct as of 09 Dec 2026 is ₹234.93",
     "nav_currency": "INR",
-    "one_day_change_pct": 0.1,
-    "inception_return": 19.81,
+    "one_day_change_pct": 0.4,
+    "inception_return": 19.85,
     "short_name": "HDFC Mid Cap Fund Direct",
     "amc_name": "HDFC Mutual Fund",
     "fund_category": "Equity",
@@ -28,41 +28,41 @@
     "exit_load": "1.0%",
     "lock_in": "No Lock-in",
     "turnover": "7.16%",
-    "return_1m": "7.35%",
-    "return_1m_benchmark": "7.85%",
-    "return_1m_category_avg": "7.88%",
+    "return_1m": "3.7%",
+    "return_1m_benchmark": "2.48%",
+    "return_1m_category_avg": "3.91%",
     "return_1m_category_rank": "2/29",
-    "return_3m": "-2.07%",
-    "return_3m_benchmark": "-3.64%",
-    "return_3m_category_avg": "-2.83%",
+    "return_3m": "0.28%",
+    "return_3m_benchmark": "-0.11%",
+    "return_3m_category_avg": "0.41%",
     "return_3m_category_rank": "3/29",
-    "return_6m": "3.77%",
-    "return_6m_benchmark": "-1.01%",
-    "return_6m_category_avg": "2.03%",
+    "return_6m": "7.52%",
+    "return_6m_benchmark": "3.37%",
+    "return_6m_category_avg": "8.04%",
     "return_6m_category_rank": "3/29",
-    "return_1y": "2.62%",
-    "return_1y_benchmark": "1.04%",
-    "return_1y_category_avg": "3.84%",
+    "return_1y": "5.83%",
+    "return_1y_benchmark": "4.81%",
+    "return_1y_category_avg": "8.97%",
     "return_1y_category_rank": "1/27",
-    "return_3y": "15.87%",
-    "return_3y_benchmark": "13.06%",
-    "return_3y_category_avg": "14.89%",
+    "return_3y": "14.4%",
+    "return_3y_benchmark": "11.77%",
+    "return_3y_category_avg": "13.58%",
     "return_3y_category_rank": "2/19",
-    "return_5y": "19.48%",
-    "return_5y_benchmark": "15.01%",
-    "return_5y_category_avg": "15.22%",
+    "return_5y": "18.87%",
+    "return_5y_benchmark": "14.53%",
+    "return_5y_category_avg": "14.76%",
     "return_5y_category_rank": "14/21",
     "performance_highlight": "The fund has consistently outperformed the benchmark (Nifty Midcap 150) over the last 1Y, 3Y, 5Y time periods.",
-    "alpha_3y": "2.50",
-    "beta_3y": "0.84",
-    "sharpe_3y": "0.60",
-    "sortino_3y": "0.88",
-    "info_ratio_3y": "0.40",
-    "total_holdings_count": 79,
+    "alpha_3y": "2.68",
+    "beta_3y": "0.85",
+    "sharpe_3y": "0.61",
+    "sortino_3y": "0.90",
+    "info_ratio_3y": "0.47",
+    "total_holdings_count": 76,
     "holdings_count_breakdown": {
         "Equity Holdings": {
-            "count": 79,
-            "pct": 93.11953
+            "count": 76,
+            "pct": 94.00649
         }
     },
     "top_holdings": [
@@ -70,7 +70,7 @@
             "name": "The Federal Bank Ltd",
             "sector": "Financial Services",
             "shares": 127825000,
-            "allocation_pct": "4.31%",
+            "allocation_pct": "4.39%",
             "change_pct": "0%",
             "asset_class": "Equity"
         },
@@ -78,39 +78,15 @@
             "name": "AU Small Finance Bank Ltd",
             "sector": "Financial Services",
             "shares": 40433217,
-            "allocation_pct": "3.47%",
+            "allocation_pct": "3.76%",
             "change_pct": "1.8%",
-            "asset_class": "Equity"
-        },
-        {
-            "name": "Ipca Laboratories Ltd",
-            "sector": "Healthcare",
-            "shares": 18140659,
-            "allocation_pct": "3.47%",
-            "change_pct": "0%",
-            "asset_class": "Equity"
-        },
-        {
-            "name": "Coforge Ltd",
-            "sector": "Technology",
-            "shares": 15620600,
-            "allocation_pct": "3.17%",
-            "change_pct": "0%",
-            "asset_class": "Equity"
-        },
-        {
-            "name": "Indian Bank",
-            "sector": "Financial Services",
-            "shares": 36854482,
-            "allocation_pct": "3.17%",
-            "change_pct": "0%",
             "asset_class": "Equity"
         },
         {
             "name": "Max Financial Services Ltd",
             "sector": "Financial Services",
             "shares": 26114231,
-            "allocation_pct": "3.11%",
+            "allocation_pct": "3.4%",
             "change_pct": "0%",
             "asset_class": "Equity"
         },
@@ -118,7 +94,15 @@
             "name": "Glenmark Pharmaceuticals Ltd",
             "sector": "Healthcare",
             "shares": 13408183,
-            "allocation_pct": "3.06%",
+            "allocation_pct": "3.39%",
+            "change_pct": "0%",
+            "asset_class": "Equity"
+        },
+        {
+            "name": "Indian Bank",
+            "sector": "Financial Services",
+            "shares": 36854482,
+            "allocation_pct": "3.22%",
             "change_pct": "0%",
             "asset_class": "Equity"
         },
@@ -126,7 +110,23 @@
             "name": "Balkrishna Industries Ltd",
             "sector": "Consumer Cyclical",
             "shares": 14341251,
-            "allocation_pct": "2.95%",
+            "allocation_pct": "3.16%",
+            "change_pct": "0%",
+            "asset_class": "Equity"
+        },
+        {
+            "name": "Coforge Ltd",
+            "sector": "Technology",
+            "shares": 15620600,
+            "allocation_pct": "2.99%",
+            "change_pct": "0%",
+            "asset_class": "Equity"
+        },
+        {
+            "name": "Ipca Laboratories Ltd",
+            "sector": "Healthcare",
+            "shares": 18140659,
+            "allocation_pct": "2.9%",
             "change_pct": "0%",
             "asset_class": "Equity"
         },
@@ -134,7 +134,7 @@
             "name": "Marico Ltd",
             "sector": "Consumer Defensive",
             "shares": 31954285,
-            "allocation_pct": "2.54%",
+            "allocation_pct": "2.66%",
             "change_pct": "4.2%",
             "asset_class": "Equity"
         },
@@ -150,8 +150,8 @@
     "asset_allocation": [
         {
             "name": "Equity",
-            "pct": "93.1%",
-            "pct_value": 93.1,
+            "pct": "94%",
+            "pct_value": 94,
             "breakdown_label": "Size breakup",
             "breakdown": [
                 {
@@ -173,8 +173,8 @@
         },
         {
             "name": "Debt & Cash",
-            "pct": "6.9%",
-            "pct_value": 6.9,
+            "pct": "6%",
+            "pct_value": 6,
             "breakdown_label": "Credit rating breakup",
             "breakdown": []
         }
@@ -261,16 +261,16 @@
     "ranking_scores": {},
     "ranking_pros": [],
     "ranking_cons": [],
-    "about": "About HDFC Mid Cap Fund Direct HDFC Mid Cap Opportunities Fund is a  mid-cap mutual fund  that is required by SEBI (Securities and Exchange Board of India) to invest at least 65% of its assets in  mid-sized companies . These are companies that rank 101st to 250th on the stock exchange as per their market capitalization. \n   \n The fund uses the  Nifty Mid Cap 150 TRI  as its benchmark index. A benchmark index measures and compares the fund's performance against a broader market of mid-cap companies. HDFC Mid Cap Opportunities Fund maintains a strong focus on sectors like Financials, Automobiles, Healthcare, Technology, etc. \n   \n Investment Strategy \n The fund manager adopts a bottom-up stock-picking approach, focusing on individual companies rather than sectors or market trends. The emphasis is on identifying business with: \n   \n - Sound financial strength \n - Strong business model \n - Long-term growth potential \n   \n Should I Invest In HDFC Mid Cap Opportunties Fund? \n HDFC Mid-cap fund invests in mid-sized companies. These companies are emerging businesses that are growing rapidly and hold the potential to become large-cap. If you wish to invest in the HDFC mid-cap fund, you must have the following traits: \n   \n - Long-term investmentor \n - Moderate to high-risk appetite \n - Requires active management \n   \n Taxation On HDFC Mid Cap Direct Growth Fund \n Tax liability across all equity mutual funds is the same. For HDFC Mid Cap Fund, you will be taxed on any profit you make on the sale of your investments. If you sell your investment within 12 months, it is termed as a  Short-term capital gain  (STCG). If you sell your investments after 12 months, it is termed as  Long-term capital gain  (LTCG). The taxes on your investment are the following: \n   \n - Short-term Capital Gain Tax : 20% of STCG \n - Long-term Capital Gain Tax:  LTCG Exempted up to 1,25,000 and then 12.5%. \n   \n Allocation & Historical Returns Know more about HDFC Mid Cap Fund Direct Fund Manager Chirag Setalvad Fund Manager of  HDFC Mid Cap Fund Direct, since 25 June 2007 Dhruv Muchhal Fund Manager of  HDFC Mid Cap Fund Direct, since 22 June 2023 Learn more about HDFC Mutual Fund AUM Change All changes are between Aug'26 and Oct'26 Parameters Oct'26 Sep'26 Aug'26 AUM ₹ 1L Cr ₹ 1L Cr ₹ 1.1L Cr AUM of the fund stands at 1L Cr as of Oct'26 AUM decreased by 1.2K Cr  between Oct'26 and Sep'26",
-    "fund_managers": "Chirag Setalvad, Dhruv Muchhal",
+    "about": "About HDFC Mid Cap Fund Direct HDFC Mid Cap Opportunities Fund is a  mid-cap mutual fund  that is required by SEBI (Securities and Exchange Board of India) to invest at least 65% of its assets in  mid-sized companies . These are companies that rank 101st to 250th on the stock exchange as per their market capitalization. \n   \n The fund uses the  Nifty Mid Cap 150 TRI  as its benchmark index. A benchmark index measures and compares the fund's performance against a broader market of mid-cap companies. HDFC Mid Cap Opportunities Fund maintains a strong focus on sectors like Financials, Automobiles, Healthcare, Technology, etc. \n   \n Investment Strategy \n The fund manager adopts a bottom-up stock-picking approach, focusing on individual companies rather than sectors or market trends. The emphasis is on identifying business with: \n   \n - Sound financial strength \n - Strong business model \n - Long-term growth potential \n   \n Should I Invest In HDFC Mid Cap Opportunties Fund? \n HDFC Mid-cap fund invests in mid-sized companies. These companies are emerging businesses that are growing rapidly and hold the potential to become large-cap. If you wish to invest in the HDFC mid-cap fund, you must have the following traits: \n   \n - Long-term investmentor \n - Moderate to high-risk appetite \n - Requires active management \n   \n Taxation On HDFC Mid Cap Direct Growth Fund \n Tax liability across all equity mutual funds is the same. For HDFC Mid Cap Fund, you will be taxed on any profit you make on the sale of your investments. If you sell your investment within 12 months, it is termed as a  Short-term capital gain  (STCG). If you sell your investments after 12 months, it is termed as  Long-term capital gain  (LTCG). The taxes on your investment are the following: \n   \n - Short-term Capital Gain Tax : 20% of STCG \n - Long-term Capital Gain Tax:  LTCG Exempted up to 1,25,000 and then 12.5%. \n   \n Allocation & Historical Returns Know more about HDFC Mid Cap Fund Direct Fund Manager Dhruv Muchhal Fund Manager of  HDFC Mid Cap Fund Direct, since 22 June 2023 Chirag Setalvad Fund Manager of  HDFC Mid Cap Fund Direct, since 25 June 2007 Learn more about HDFC Mutual Fund AUM Change All changes are between Aug'26 and Oct'26 Parameters Oct'26 Sep'26 Aug'26 AUM ₹ 1L Cr ₹ 1L Cr ₹ 1.1L Cr AUM of the fund stands at 1L Cr as of Oct'26 AUM decreased by 1.2K Cr  between Oct'26 and Sep'26",
+    "fund_managers": "Dhruv Muchhal, Chirag Setalvad",
     "fund_managers_detail": [
-        {
-            "name": "Chirag Setalvad",
-            "subtitle": "Fund Manager of  HDFC Mid Cap Fund Direct, since 25 June 2007"
-        },
         {
             "name": "Dhruv Muchhal",
             "subtitle": "Fund Manager of  HDFC Mid Cap Fund Direct, since 22 June 2023"
+        },
+        {
+            "name": "Chirag Setalvad",
+            "subtitle": "Fund Manager of  HDFC Mid Cap Fund Direct, since 25 June 2007"
         }
     ],
     "amc_page_url": "https://www.indmoney.com/mutual-funds/amc/hdfc-mutual-fund",
@@ -312,6 +312,10 @@
     "number_of_folios": null,
     "country_allocation": null,
     "historical_nav": [
+        {
+            "date": "09-12-2026",
+            "nav": "234.93000"
+        },
         {
             "date": "08-12-2026",
             "nav": "234.40100"
@@ -1287,19 +1291,15 @@
         {
             "date": "11-12-2025",
             "nav": "221.62200"
-        },
-        {
-            "date": "10-12-2025",
-            "nav": "221.13900"
         }
     ],
     "mfapi_fund_house": "HDFC Mutual Fund",
     "mfapi_scheme_type": "Open Ended Schemes",
     "mfapi_scheme_category": "Equity Scheme - Mid Cap Fund",
     "mfapi_scheme_name": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-    "previous_day_nav": "233.53100",
-    "nav_change_absolute": "₹0.87",
-    "nav_change_pct": "0.37%",
+    "previous_day_nav": "234.40100",
+    "nav_change_absolute": "₹0.53",
+    "nav_change_pct": "0.23%",
     "taxation": {
         "fund_tax_category": "Equity",
         "stcg_tax_rate": "20%",
