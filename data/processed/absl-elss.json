@@ -1,11 +1,11 @@
 {
     "fund_name": "Aditya Birla Sun Life ELSS Tax Saver Direct Plan Growth",
-    "nav": "₹72.75",
-    "nav_date": "11 Dec 2026",
-    "nav_text": "Latest NAV for Aditya Birla Sun Life ELSS Tax Saver Direct Fund as of 11 Dec 2026 is ₹72.75",
+    "nav": "₹72.89",
+    "nav_date": "15 Dec 2026",
+    "nav_text": "Latest NAV for Aditya Birla Sun Life ELSS Tax Saver Direct Fund as of 15 Dec 2026 is ₹72.89",
     "nav_currency": "INR",
-    "one_day_change_pct": 0.5,
-    "inception_return": 13.82,
+    "one_day_change_pct": 0.4,
+    "inception_return": 13.84,
     "short_name": "Aditya Birla Sun Life ELSS Tax Saver Direct Fund",
     "amc_name": "Aditya Birla Sun Life Mutual Fund",
     "fund_category": "Equity",
@@ -28,29 +28,29 @@
     "exit_load": "0%",
     "lock_in": "3 Years",
     "turnover": "28.07%",
-    "return_1m": "2.74%",
-    "return_1m_benchmark": "1.88%",
+    "return_1m": "2.93%",
+    "return_1m_benchmark": "1.96%",
     "return_1m_category_avg": "2.54%",
     "return_1m_category_rank": "29/34",
-    "return_3m": "6.3%",
-    "return_3m_benchmark": "5.95%",
-    "return_3m_category_avg": "6.25%",
+    "return_3m": "6.72%",
+    "return_3m_benchmark": "7.67%",
+    "return_3m_category_avg": "6.31%",
     "return_3m_category_rank": "27/34",
-    "return_6m": "10.44%",
-    "return_6m_benchmark": "9.55%",
-    "return_6m_category_avg": "11.71%",
+    "return_6m": "8.71%",
+    "return_6m_benchmark": "5.72%",
+    "return_6m_category_avg": "9.46%",
     "return_6m_category_rank": "27/33",
-    "return_1y": "4.44%",
-    "return_1y_benchmark": "2.87%",
-    "return_1y_category_avg": "5.06%",
+    "return_1y": "4.27%",
+    "return_1y_benchmark": "2%",
+    "return_1y_category_avg": "4.35%",
     "return_1y_category_rank": "29/32",
-    "return_3y": "11.49%",
-    "return_3y_benchmark": "8.88%",
-    "return_3y_category_avg": "10.33%",
+    "return_3y": "11.18%",
+    "return_3y_benchmark": "8.12%",
+    "return_3y_category_avg": "9.91%",
     "return_3y_category_rank": "23/23",
-    "return_5y": "9.61%",
-    "return_5y_benchmark": "9.84%",
-    "return_5y_category_avg": "11.59%",
+    "return_5y": "9.81%",
+    "return_5y_benchmark": "10.11%",
+    "return_5y_category_avg": "11.71%",
     "return_5y_category_rank": "27/31",
     "performance_highlight": "The fund has outperformed the benchmark (Nifty 500) over 1Y, 3Y, but underperformed over 5Y.",
     "alpha_3y": "1.27",
@@ -71,7 +71,7 @@
             "sector": "Financial Services",
             "shares": 7647842,
             "allocation_pct": "8.63%",
-            "change_pct": "0%",
+            "change_pct": "-1.3%",
             "asset_class": "Equity"
         },
         {
@@ -79,7 +79,7 @@
             "sector": "Financial Services",
             "shares": 13050504,
             "allocation_pct": "7.64%",
-            "change_pct": "0%",
+            "change_pct": "8.3%",
             "asset_class": "Equity"
         },
         {
@@ -87,7 +87,7 @@
             "sector": "Financial Services",
             "shares": 4651415,
             "allocation_pct": "3.63%",
-            "change_pct": "-4.1%",
+            "change_pct": "0%",
             "asset_class": "Equity"
         },
         {
@@ -119,7 +119,7 @@
             "sector": "Technology",
             "shares": 4403180,
             "allocation_pct": "2.8%",
-            "change_pct": "-4.3%",
+            "change_pct": "0%",
             "asset_class": "Equity"
         },
         {
@@ -127,7 +127,7 @@
             "sector": "Financial Services",
             "shares": 2660879,
             "allocation_pct": "2.48%",
-            "change_pct": "-23.5%",
+            "change_pct": "-18.4%",
             "asset_class": "Equity"
         },
         {
@@ -135,7 +135,7 @@
             "sector": "Financial Services",
             "shares": 9056437,
             "allocation_pct": "2.29%",
-            "change_pct": "-17.9%",
+            "change_pct": "-9.9%",
             "asset_class": "Equity"
         },
         {
@@ -143,7 +143,7 @@
             "sector": "Financial Services",
             "shares": 3102527,
             "allocation_pct": "2.28%",
-            "change_pct": "0%",
+            "change_pct": "20.5%",
             "asset_class": "Equity"
         }
     ],
@@ -193,68 +193,68 @@
     "sector_allocation": [
         {
             "name": "Financial Services",
-            "pct": "32.8%",
-            "pct_value": 32.8,
+            "pct": "32.6%",
+            "pct_value": 32.6,
             "asset_class": "Equity"
         },
         {
             "name": "Consumer Cyclical",
-            "pct": "12.8%",
-            "pct_value": 12.8,
+            "pct": "12.5%",
+            "pct_value": 12.5,
             "asset_class": "Equity"
         },
         {
             "name": "Tech",
-            "pct": "10.7%",
-            "pct_value": 10.7,
+            "pct": "10.8%",
+            "pct_value": 10.8,
             "asset_class": "Equity"
         },
         {
             "name": "Health",
-            "pct": "9.4%",
-            "pct_value": 9.4,
+            "pct": "9.3%",
+            "pct_value": 9.3,
             "asset_class": "Equity"
         },
         {
             "name": "Consumer Defensive",
+            "pct": "8.6%",
+            "pct_value": 8.6,
+            "asset_class": "Equity"
+        },
+        {
+            "name": "Industrial",
             "pct": "8.5%",
             "pct_value": 8.5,
             "asset_class": "Equity"
         },
         {
-            "name": "Industrial",
-            "pct": "8.3%",
-            "pct_value": 8.3,
-            "asset_class": "Equity"
-        },
-        {
             "name": "Basic Materials",
-            "pct": "5.3%",
-            "pct_value": 5.3,
+            "pct": "6.1%",
+            "pct_value": 6.1,
             "asset_class": "Equity"
         },
         {
             "name": "Energy",
-            "pct": "4.3%",
-            "pct_value": 4.3,
+            "pct": "4%",
+            "pct_value": 4,
             "asset_class": "Equity"
         },
         {
             "name": "Utilities",
-            "pct": "3.3%",
-            "pct_value": 3.3,
+            "pct": "3.4%",
+            "pct_value": 3.4,
             "asset_class": "Equity"
         },
         {
             "name": "Communication",
-            "pct": "2.9%",
-            "pct_value": 2.9,
+            "pct": "2.8%",
+            "pct_value": 2.8,
             "asset_class": "Equity"
         },
         {
             "name": "Real Estate",
-            "pct": "1.6%",
-            "pct_value": 1.6,
+            "pct": "1.4%",
+            "pct_value": 1.4,
             "asset_class": "Equity"
         },
         {
@@ -273,7 +273,7 @@
     "ranking_scores": {},
     "ranking_pros": [],
     "ranking_cons": [],
-    "about": "About Aditya Birla Sun Life ELSS Tax Saver Direct Fund Aditya Birla Sun Life ELSS Tax Saver Direct Plan Growth is an equity fund. This fund was started on 1 January, 2013. The fund is managed by Dhaval Shah. The fund could potentially beat inflation in the long-run. Key Parameters Aditya Birla Sun Life ELSS Tax Saver Direct Fund has ₹14935 Cr worth of assets under management (AUM) as on Nov 2026 and is more than category average. The fund has an expense ratio 1.1. Returns Aditya Birla Sun Life ELSS Tax Saver Direct Fund has given a CAGR return of 13.82% since inception. Over the last 1, 3 and 5 years the fund has given a CAGR return of 4.44%, 11.49% and 9.61% respectively. Holdings Aditya Birla Sun Life ELSS Tax Saver Direct Fund has allocated its funds majorly in Cash Equivalent, Financial Services, Consumer Cyclical, Health, Tech, Corporate, Consumer Defensive, Industrial, Basic Materials, Communication, Utilities, Real Estate, Energy. Its top holdings are ICICI Bank Ltd, HDFC Bank Ltd, State Bank of India, Eternal Ltd, Bharti Airtel Ltd Taxation As it is a elss (tax savings) mutual fund the taxation is as follows: For short term (less than a year) capital gains will be taxed at 20% For long term (more than 1 year) capital gains will be taxed at 12.5% without indexation benefit Dividends will always be taxed at slab rate. Long term gains upto Rs 1 lakh are exempt capital gains tax. Investment objective of Aditya Birla Sun Life ELSS Tax Saver Direct Fund An Open-ended equity linked savings scheme (ELSS) with the objective of long term growth of capital through a portfolio with a target allocation of 80% equity,\n20% debt and money market securities. Minimum Investment and lockin period Minimum investment for lump sum payment is INR 500.00 and for SIP is INR 500.00. There is a lock in period for Aditya Birla Sun Life ELSS Tax Saver Direct Fund of 3 Years Know more about Aditya Birla Sun Life ELSS Tax Saver Direct Fund Fund Manager Dhaval Shah Fund Manager of  Aditya Birla Sun Life ELSS Tax Saver Direct Fund, since 31 October 2024 Learn more about Aditya Birla Sun Life Mutual Fund AUM Change All changes are between Aug'26 and Oct'26 Parameters Oct'26 Sep'26 Aug'26 AUM ₹ 13.4K Cr ₹ 13.6K Cr ₹ 14.5K Cr AUM of the fund stands at 13.4K Cr as of Oct'26 AUM decreased by 191.5 Cr  between Oct'26 and Sep'26",
+    "about": "About Aditya Birla Sun Life ELSS Tax Saver Direct Fund Aditya Birla Sun Life ELSS Tax Saver Direct Plan Growth is an equity fund. This fund was started on 1 January, 2013. The fund is managed by Dhaval Shah. The fund could potentially beat inflation in the long-run. Key Parameters Aditya Birla Sun Life ELSS Tax Saver Direct Fund has ₹14935 Cr worth of assets under management (AUM) as on Dec 2026 and is more than category average. The fund has an expense ratio 1.1. Returns Aditya Birla Sun Life ELSS Tax Saver Direct Fund has given a CAGR return of 13.82% since inception. Over the last 1, 3 and 5 years the fund has given a CAGR return of 4.08%, 10.86% and 9.84% respectively. Holdings Aditya Birla Sun Life ELSS Tax Saver Direct Fund has allocated its funds majorly in Cash Equivalent, Financial Services, Consumer Cyclical, Health, Tech, Corporate, Consumer Defensive, Industrial, Basic Materials, Communication, Utilities, Real Estate, Energy. Its top holdings are ICICI Bank Ltd, HDFC Bank Ltd, State Bank of India, Eternal Ltd, Bharti Airtel Ltd Taxation As it is a elss (tax savings) mutual fund the taxation is as follows: For short term (less than a year) capital gains will be taxed at 20% For long term (more than 1 year) capital gains will be taxed at 12.5% without indexation benefit Dividends will always be taxed at slab rate. Long term gains upto Rs 1 lakh are exempt capital gains tax. Investment objective of Aditya Birla Sun Life ELSS Tax Saver Direct Fund An Open-ended equity linked savings scheme (ELSS) with the objective of long term growth of capital through a portfolio with a target allocation of 80% equity,\n20% debt and money market securities. Minimum Investment and lockin period Minimum investment for lump sum payment is INR 500.00 and for SIP is INR 500.00. There is a lock in period for Aditya Birla Sun Life ELSS Tax Saver Direct Fund of 3 Years Know more about Aditya Birla Sun Life ELSS Tax Saver Direct Fund Fund Manager Dhaval Shah Fund Manager of  Aditya Birla Sun Life ELSS Tax Saver Direct Fund, since 31 October 2024 Learn more about Aditya Birla Sun Life Mutual Fund AUM Change All changes are between Sep'26 and Nov'26 Parameters Nov'26 Oct'26 Sep'26 AUM ₹ 14.9K Cr ₹ 13.4K Cr ₹ 13.6K Cr AUM of the fund stands at 14.9K Cr as of Nov'26 AUM increased by 1.6K Cr between Nov'26 and Oct'26",
     "fund_managers": "Dhaval Shah",
     "fund_managers_detail": [
         {
@@ -283,13 +283,13 @@
     ],
     "amc_page_url": "https://www.indmoney.com/mutual-funds/amc/aditya-birla-mutual-fund",
     "aum_history": {
+        "Nov'26": "₹ 14.9K Cr",
         "Oct'26": "₹ 13.4K Cr",
-        "Sep'26": "₹ 13.6K Cr",
-        "Aug'26": "₹ 14.5K Cr"
+        "Sep'26": "₹ 13.6K Cr"
     },
     "aum_change_summary": [
-        "AUM of the fund stands at 13.4K Cr as of Oct'26",
-        "AUM decreased by 191.5 Cr  between Oct'26 and Sep'26"
+        "AUM of the fund stands at 14.9K Cr as of Nov'26",
+        "AUM increased by 1.6K Cr between Nov'26 and Oct'26"
     ],
     "scheme_code": 119544,
     "isin_growth": "INF209K01UN8",
@@ -320,6 +320,10 @@
     "number_of_folios": null,
     "country_allocation": null,
     "historical_nav": [
+        {
+            "date": "15-12-2026",
+            "nav": "72.89000"
+        },
         {
             "date": "14-12-2026",
             "nav": "73.04000"
@@ -1295,19 +1299,15 @@
         {
             "date": "17-12-2025",
             "nav": "69.56000"
-        },
-        {
-            "date": "16-12-2025",
-            "nav": "69.64000"
         }
     ],
     "mfapi_fund_house": "Aditya Birla Sun Life Mutual Fund",
     "mfapi_scheme_type": "Open Ended Schemes",
     "mfapi_scheme_category": "Equity Scheme - ELSS",
     "mfapi_scheme_name": "Aditya Birla Sun Life ELSS Tax Saver Fund - Direct Plan - GROWTH",
-    "previous_day_nav": "72.75000",
-    "nav_change_absolute": "₹0.29",
-    "nav_change_pct": "0.40%",
+    "previous_day_nav": "73.04000",
+    "nav_change_absolute": "₹-0.15",
+    "nav_change_pct": "-0.21%",
     "taxation": {
         "fund_tax_category": "Equity",
         "stcg_tax_rate": "20%",
