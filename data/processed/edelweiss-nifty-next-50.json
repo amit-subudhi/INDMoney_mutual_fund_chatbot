@@ -307,6 +307,10 @@
     "country_allocation": null,
     "historical_nav": [
         {
+            "date": "17-12-2026",
+            "nav": "17.05410"
+        },
+        {
             "date": "16-12-2026",
             "nav": "17.04130"
         },
@@ -1281,19 +1285,15 @@
         {
             "date": "19-12-2025",
             "nav": "15.88560"
-        },
-        {
-            "date": "18-12-2025",
-            "nav": "15.75860"
         }
     ],
     "mfapi_fund_house": "Edelweiss Mutual Fund",
     "mfapi_scheme_type": "Open Ended Schemes",
     "mfapi_scheme_category": "Other Scheme - Index Funds",
     "mfapi_scheme_name": "Edelweiss Nifty Next 50 Index Fund - Direct Plan - Growth",
-    "previous_day_nav": "17.18560",
-    "nav_change_absolute": "₹-0.14",
-    "nav_change_pct": "-0.84%",
+    "previous_day_nav": "17.04130",
+    "nav_change_absolute": "₹0.01",
+    "nav_change_pct": "0.08%",
     "taxation": {
         "fund_tax_category": "Equity",
         "stcg_tax_rate": "20%",
