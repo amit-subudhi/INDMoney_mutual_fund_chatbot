@@ -335,6 +335,10 @@
     "country_allocation": null,
     "historical_nav": [
         {
+            "date": "23-12-2026",
+            "nav": "2446.14900"
+        },
+        {
             "date": "22-12-2026",
             "nav": "2434.44400"
         },
@@ -1309,19 +1313,15 @@
         {
             "date": "26-12-2025",
             "nav": "2259.64000"
-        },
-        {
-            "date": "24-12-2025",
-            "nav": "2266.39900"
         }
     ],
     "mfapi_fund_house": "HDFC Mutual Fund",
     "mfapi_scheme_type": "Open Ended Schemes",
     "mfapi_scheme_category": "Equity Scheme - Flexi Cap Fund",
     "mfapi_scheme_name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
-    "previous_day_nav": "2447.82800",
-    "nav_change_absolute": "₹-13.38",
-    "nav_change_pct": "-0.55%",
+    "previous_day_nav": "2434.44400",
+    "nav_change_absolute": "₹11.70",
+    "nav_change_pct": "0.48%",
     "taxation": {
         "fund_tax_category": "Equity",
         "stcg_tax_rate": "20%",

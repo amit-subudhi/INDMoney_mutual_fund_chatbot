@@ -313,6 +313,10 @@
     "country_allocation": null,
     "historical_nav": [
         {
+            "date": "23-12-2026",
+            "nav": "233.24000"
+        },
+        {
             "date": "22-12-2026",
             "nav": "231.66000"
         },
@@ -1287,19 +1291,15 @@
         {
             "date": "26-12-2025",
             "nav": "222.77600"
-        },
-        {
-            "date": "24-12-2025",
-            "nav": "223.50700"
         }
     ],
     "mfapi_fund_house": "HDFC Mutual Fund",
     "mfapi_scheme_type": "Open Ended Schemes",
     "mfapi_scheme_category": "Equity Scheme - Mid Cap Fund",
     "mfapi_scheme_name": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-    "previous_day_nav": "232.95100",
-    "nav_change_absolute": "₹-1.29",
-    "nav_change_pct": "-0.55%",
+    "previous_day_nav": "231.66000",
+    "nav_change_absolute": "₹1.58",
+    "nav_change_pct": "0.68%",
     "taxation": {
         "fund_tax_category": "Equity",
         "stcg_tax_rate": "20%",
