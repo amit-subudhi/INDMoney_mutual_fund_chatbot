@@ -313,6 +313,10 @@
     "country_allocation": null,
     "historical_nav": [
         {
+            "date": "24-12-2026",
+            "nav": "230.81300"
+        },
+        {
             "date": "23-12-2026",
             "nav": "233.24000"
         },
@@ -1297,9 +1301,9 @@
     "mfapi_scheme_type": "Open Ended Schemes",
     "mfapi_scheme_category": "Equity Scheme - Mid Cap Fund",
     "mfapi_scheme_name": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-    "previous_day_nav": "231.66000",
-    "nav_change_absolute": "₹1.58",
-    "nav_change_pct": "0.68%",
+    "previous_day_nav": "233.24000",
+    "nav_change_absolute": "₹-2.43",
+    "nav_change_pct": "-1.04%",
     "taxation": {
         "fund_tax_category": "Equity",
         "stcg_tax_rate": "20%",
